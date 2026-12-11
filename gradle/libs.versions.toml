@@ -36,7 +36,7 @@ accompanist-insetsUi = { module = "com.google.accompanist:accompanist-insets-ui"
 accompanist-systemuicontroller = { module = "com.google.accompanist:accompanist-systemuicontroller", version.ref = "accompanist" }
 android-desugar = "com.android.tools:desugar_jdk_libs:2.0.2"
 androidx-core-ktx = "androidx.core:core-ktx:1.9.0"
-androidx-activityCompose = "androidx.activity:activity-compose:1.6.1"
+androidx-activityCompose = "androidx.activity:activity-compose:1.13.0"
 androidx-appCompat = "androidx.appcompat:appcompat:1.6.1"
 androidx-lifecycle-viewmodel = "androidx.lifecycle:lifecycle-viewmodel:2.5.1"
 androidx-lifecycle-viewmodelKtx = "androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1"
